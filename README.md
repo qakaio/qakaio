@@ -126,7 +126,3 @@ I'm interested in connecting with engineering leaders, recruiters, and teams loo
 - 📧 **Email:** [kaioqa@protonmail.com](mailto:kaioqa@protonmail.com)
 
 **Available for remote QA Engineering opportunities, international contracts, and collaborations.**
-
----
-
-*Quality is not just about finding bugs. It's about building systems that prevent them.*

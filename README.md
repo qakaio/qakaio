@@ -91,8 +91,6 @@ Practical security testing exercises using DVWA, SQL injection scenarios, Python
 
 ## 🎯 Quality Engineering Principles
 
-I believe effective QA engineering goes beyond writing test scripts.
-
 My work and technical interests focus on:
 
 - Shift-left testing and early defect prevention.

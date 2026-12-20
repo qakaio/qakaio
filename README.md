@@ -22,8 +22,6 @@ I have worked with international teams and companies through remote contract eng
 - **Performance Testing:** Load testing, performance baselines, and bottleneck analysis.
 - **Security Testing:** Applying security testing practices and identifying common application vulnerabilities.
 
-My approach is simple: quality should be engineered into the product, not inspected only at the end.
-
 ---
 
 ## 🛠 Technical Skills
